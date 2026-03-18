@@ -1,0 +1,6 @@
+@ToDoListApi_HostAddress = http://localhost:5239
+
+GET {{ToDoListApi_HostAddress}}/todolist/
+Accept: application/json
+
+###
